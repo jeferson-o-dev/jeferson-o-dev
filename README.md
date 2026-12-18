@@ -2,7 +2,7 @@
 
 **`Assistente de Suporte em TI | Redes & Infraestrutura | Estudante de Ciência da Computação`**
 
-Me chamo Jeferson Antonio, tenho 29 anos e estou cursando Ciência da Computação. Trabalho com TI há 1 ano e 7 meses, atuando em Help Desk N1/N2, com redes, infraestrutura, Active Directory e Windows Server. Em paralelo, estudo Java por conta própria e já fiz um bootcamp de Java com Spring. Gosto de unir os dois lados: entender como a infraestrutura funciona e construir sistemas que resolvem problemas reais do dia a dia.
+Me chamo Jeferson Antonio, tenho 29 anos e estou cursando um bacharelado em Ciência da Computação. Trabalho com TI há 1 ano e 7 meses, atuando em Help Desk N1/N2, com redes, infraestrutura, Active Directory e Windows Server. Em paralelo, estudo Java por conta própria e já fiz um bootcamp de Java com Spring. Gosto de unir os dois lados: entender como a infraestrutura funciona e construir sistemas que resolvem problemas reais do dia a dia.
 
 <p align="left">
     <a href="https://www.linkedin.com/in/jeferson-antonio/">
